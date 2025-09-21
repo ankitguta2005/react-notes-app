@@ -8,7 +8,7 @@ A simple **React Notes App** with the following features:
 - Responsive and modern UI with TailwindCSS
 
 ## Live Demo
-Check out the project online: [IPL Schedule Live](https://mellifluous-wisp-ba45bb.netlify.app/)
+Check out the project online: [Note App](https://mellifluous-wisp-ba45bb.netlify.app/)
 
 ## Run Locally
 ```bash
