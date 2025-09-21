@@ -5,7 +5,10 @@ A simple **React Notes App** with the following features:
 - Mark notes as completed ✅  
 - Timestamp for each note 🕒  
 - Counters for total, completed, and pending notes 📊  
-- Responsive and modern UI with TailwindCSS  
+- Responsive and modern UI with TailwindCSS
+
+## Live Demo
+Check out the project online: [IPL Schedule Live](https://mellifluous-wisp-ba45bb.netlify.app/)
 
 ## Run Locally
 ```bash
